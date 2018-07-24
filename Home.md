@@ -1,4 +1,4 @@
-#The problem 
+# The problem 
 
 Microservices are really great especially when done with frequent 
 delivery. But frequent delivery is not easy. One of the key ingredients 
@@ -23,7 +23,7 @@ in other words: compare capabilities of you service with expectations of its con
 or in yet another words: do contract testing but a kind that's environment aware. 
 This is exactly what Judge-D gives you.  
 
-#The solution
+# The solution
 
 Judge-D stores 
 1. composition of an environment (all available services with version)
