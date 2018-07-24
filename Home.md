@@ -6,9 +6,7 @@ is deployment pipeline which you can trust. I mean, when a change you've just ma
 goes through deployment pipeline and passes series tests (unit, integration, e2e) 
 you're SURE you can deploy to PROD. 
 
-But the question is: 
-
-**How do you know it will still work on PROD?** 
+But the question is: **How do you know it will still work on PROD?** 
 
 I can tell you this: it's not a question easy to answer. Sure, there are things which easily 
 verifiable like *will it start*. But there are others not that easy: *Will it be able to talk to other services* (did I make a type in that DTO representing the response comming from other service), *Will other services be able to talk this this one I've just changed* (maybe accidentally I've changed the endpoint name) 
